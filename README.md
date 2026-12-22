@@ -1,0 +1,1 @@
+# GenAI-Equipment-SME-Assistant
