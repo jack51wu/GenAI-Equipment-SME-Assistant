@@ -134,3 +134,7 @@ This project showcases a comprehensive guide to building a serverless Generative
 
 
 ## Video Result
+
+
+https://github.com/user-attachments/assets/58dc0ec7-566f-491f-8ecc-eb8358e1b031
+
